@@ -2,7 +2,7 @@
 
 ## Architecture
 
-![](https://raw.githubusercontent.com/wiki/pacroy/scrum-workshop/uploads/architecture_diagram.jpg)
+![](https://raw.githubusercontent.com/wiki/pacroy/scrum-workshop/uploads/architecture_diagram_2.jpg)
 
 ## Features and Stories
 
